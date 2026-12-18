@@ -25,121 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9bae7ecf1ca22876@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T090000
-DTEND;TZID=America/Toronto:20261210T110000
-SUMMARY:Sensory Explorations (12 months to 6 years old)
-LOCATION:7755 Bayview Avenue\, Thornhill\, ON L3T 4P1
-DESCRIPTION:This program invites you and your child(ren) to join in fun act
- ivities involving a variety of sensory experiences. Together you and your 
- child will explore the activities using your sense of touch\, sight\, smel
- l\, taste and hearing. It’s a great way to connect with other families a
- nd educators.\n\nCentre: EarlyON Thornhill Centre\n\nSource: https://www.m
- issioninc.com/cso/york/en-ca/earlyon/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:1d8940896aa89a70@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T090000
-DTEND;TZID=America/Toronto:20261210T110000
-SUMMARY:Let’s Talk Individual Consultation (birth to 6 years old)
-LOCATION:7755 Bayview Avenue\, Thornhill\, ON L3T 4P1
-DESCRIPTION:An opportunity to consult with an educator one-on-one about par
- enting. Topics may include child development\, available community informa
- tion\, newcomer\, and pre and postnatal supports.\n\n1:1 ASQ consultation\
- n\nCentre: EarlyON Thornhill Centre\n\nSource: https://www.missioninc.com/
- cso/york/en-ca/earlyon/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:aa9b094cbeaadf3f@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T091500
-DTEND;TZID=America/Toronto:20261210T111500
-SUMMARY:Play\, Learn and Connect (birth to 6 years old)
-LOCATION:3990 14th Avenue\, Markham\, ON L3R 0B2
-DESCRIPTION:This program invites you and your child(ren) to engage in exper
- iences that promote early learning\, social skills\, and creativity. Toget
- her you may explore songs\, stories\, and hands-on activities through inte
- ractive play. It’s a great way to connect with other families and educat
- ors.\n\n**Please bring indoor shoes (or socks) for the program room.**\n\n
- Drop-in\n\nCentre: EarlyON Markham Centre\n\nSource: https://www.missionin
- c.com/cso/york/en-ca/earlyon/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:155d74fb4eb02c9e@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T133000
-DTEND;TZID=America/Toronto:20261210T150000
-SUMMARY:Open Door (birth to 6 years old)
-LOCATION:3990 14th Avenue\, Markham\, ON L3R 0B2
-DESCRIPTION:This informal program offers families the opportunity to drop i
- n for unstructured play and speak with staff members about EarlyON program
- s\, community resources\, arrange individual meetings and discuss referral
- s.\n\n**Please bring indoor shoes (or socks) for the program room.**\n\nDr
- op-in\n\nCentre: EarlyON Markham Centre\n\nSource: https://www.missioninc.
- com/cso/york/en-ca/earlyon/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:a4124e0205c229ed@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T133000
-DTEND;TZID=America/Toronto:20261210T150000
-SUMMARY:Songs\, Rhymes\, and Stories in Tamil (birth to 6 years old)
-LOCATION:3990 14th Avenue\, Markham\, ON L3R 0B2
-DESCRIPTION:This program invites you and your child(ren) to engage in singi
- ng\, rhyming\, and storytelling! This program supports development of lang
- uage and literacy skills in a fun and engaging way. It’s a great way to 
- connect with other families and educators.\n\n**This program will be facil
- itated in TAMIL.**\n\n*Please bring indoor shoes (or socks) for the progra
- m room.*\n\nDrop-in\n\nCentre: EarlyON Markham Centre\n\nSource: https://w
- ww.missioninc.com/cso/york/en-ca/earlyon/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:872416fc64b16d9c@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T140000
-DTEND;TZID=America/Toronto:20261210T153000
-SUMMARY:Songs\, Rhymes\, and Stories in Cantonese (birth to 6 years old)
-LOCATION:7755 Bayview Avenue\, Thornhill\, ON L3T 4P1
-DESCRIPTION:This program invites you and your child(ren) to engage in singi
- ng\, rhyming\, and storytelling! This program supports development of lang
- uage and literacy skills in a fun and engaging way. It’s a great way to 
- connect with other families and educators.\n\nDrop-in\n\nCentre: EarlyON T
- hornhill Centre\n\nSource: https://www.missioninc.com/cso/york/en-ca/early
- on/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:f2ba757ff294de9c@earlyon-cal
-DTSTAMP:20261217T135707Z
-DTSTART;TZID=America/Toronto:20261210T170000
-DTEND;TZID=America/Toronto:20261210T183000
-SUMMARY:Goodnight Story (birth to 6 years old)
-LOCATION:7755 Bayview Avenue\, Thornhill\, ON L3T 4P1
-DESCRIPTION:This program invites you and your child(ren) to enjoy a “Good
-  Night Story” at the end of your day. Come dressed in pajamas and bring 
- your favorite snuggle toy. Adding this to your bedtime routine can help yo
- ur child(ren) wind down and help prepare for sleep.\n\nDrop-in\n\nCentre: 
- EarlyON Thornhill Centre\n\nSource: https://www.missioninc.com/cso/york/en
- -ca/earlyon/calendar
-URL:https://www.missioninc.com/cso/york/en-ca/earlyon/calendar
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:49867490060e2bef@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261211T090000
 DTEND;TZID=America/Toronto:20261211T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -155,7 +42,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:578f7c9bb7a763eb@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261211T091500
 DTEND;TZID=America/Toronto:20261211T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -172,7 +59,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:44bc64697392f41c@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261211T140000
 DTEND;TZID=America/Toronto:20261211T150000
 SUMMARY:Triple P® Primary Care (birth to 6 years old)
@@ -190,7 +77,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:be751e990f3d4b83@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261212T090000
 DTEND;TZID=America/Toronto:20261212T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -207,7 +94,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c17140c40db20fc3@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261212T090000
 DTEND;TZID=America/Toronto:20261212T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -223,7 +110,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:240446b9509eedb8@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261212T090000
 DTEND;TZID=America/Toronto:20261212T110000
 SUMMARY:Play\, Learn and Connect for Men (birth to 6 years old)
@@ -239,7 +126,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d332471587188a38@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261212T110000
 DTEND;TZID=America/Toronto:20261212T130000
 SUMMARY:Open Door (birth to 6 years old)
@@ -254,7 +141,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8ca0456cfd656b@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261212T123000
 DTEND;TZID=America/Toronto:20261212T140000
 SUMMARY:Open Door (birth to 6 years old)
@@ -270,7 +157,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:944f0fa2b0c8b7e2@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -286,7 +173,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:91d55199864abee9@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261214T091500
 DTEND;TZID=America/Toronto:20261214T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -303,7 +190,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ac4b81333b64c39c@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261214T133000
 DTEND;TZID=America/Toronto:20261214T153000
 SUMMARY:Baby and Me (birth to 12 months)
@@ -322,7 +209,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a09258d64c0d0d5f@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261214T140000
 DTEND;TZID=America/Toronto:20261214T153000
 SUMMARY:Baby and Me (birth to 12 months)
@@ -338,7 +225,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9abaa7ef3be53672@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261215T090000
 DTEND;TZID=America/Toronto:20261215T110000
 SUMMARY:Music and Movement (birth to 6 years old)
@@ -353,7 +240,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:67243131657fb769@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261215T091500
 DTEND;TZID=America/Toronto:20261215T111500
 SUMMARY:Exploring STEAM (12 months to 6 years old)
@@ -372,7 +259,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6abb016700ba0950@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261215T133000
 DTEND;TZID=America/Toronto:20261215T150000
 SUMMARY:Baby Music and Movement (birth to 12 months)
@@ -389,7 +276,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4d29373eaaed49a1@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261215T140000
 DTEND;TZID=America/Toronto:20261215T153000
 SUMMARY:Baby Music and Movement (birth to 12 months)
@@ -404,7 +291,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:84c70a4e7820ca96@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261216T090000
 DTEND;TZID=America/Toronto:20261216T110000
 SUMMARY:Ready\, Set\, Move (12 months to 6 years old)
@@ -421,7 +308,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:baa479d8e3dd4a60@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261216T091500
 DTEND;TZID=America/Toronto:20261216T111500
 SUMMARY:Toddler Time (10 months to 30 months)
@@ -438,7 +325,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1ad2a6c7fd7bfcbf@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261216T140000
 DTEND;TZID=America/Toronto:20261216T153000
 SUMMARY:Creative Chefs (30 months to 6 years old)
@@ -460,7 +347,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6d034dcf521ac901@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261216T140000
 DTEND;TZID=America/Toronto:20261216T153000
 SUMMARY:Zumbini® for Babies (birth to 12 months)
@@ -477,7 +364,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4a56891a90f43969@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261216T143000
 DTEND;TZID=America/Toronto:20261216T153000
 SUMMARY:Open Door (birth to 6 years old)
@@ -492,7 +379,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:70389d50aab82e73@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261216T173000
 DTEND;TZID=America/Toronto:20261216T193000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -509,7 +396,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0b2ae72232b8fb63@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261217T090000
 DTEND;TZID=America/Toronto:20261217T110000
 SUMMARY:Sensory Explorations (12 months to 6 years old)
@@ -525,7 +412,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0d13c8a5aa7d18da@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261217T091500
 DTEND;TZID=America/Toronto:20261217T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -542,7 +429,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9edc887f1af27337@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261217T133000
 DTEND;TZID=America/Toronto:20261217T150000
 SUMMARY:Open Door (birth to 6 years old)
@@ -558,7 +445,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:16c59f3695ead096@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261217T133000
 DTEND;TZID=America/Toronto:20261217T150000
 SUMMARY:Songs\, Rhymes\, and Stories in Mandarin (birth to 6 years old)
@@ -575,7 +462,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:af512126964b8a57@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261217T140000
 DTEND;TZID=America/Toronto:20261217T153000
 SUMMARY:Songs\, Rhymes\, and Stories in Cantonese (birth to 6 years old)
@@ -591,7 +478,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e72ba42cea975642@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261217T170000
 DTEND;TZID=America/Toronto:20261217T183000
 SUMMARY:Goodnight Story (birth to 6 years old)
@@ -607,7 +494,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2d176626cc8b5110@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261218T090000
 DTEND;TZID=America/Toronto:20261218T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -623,7 +510,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e7518124ca810bff@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261218T091500
 DTEND;TZID=America/Toronto:20261218T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -640,7 +527,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cac9ffff27d228b2@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261219T090000
 DTEND;TZID=America/Toronto:20261219T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -657,7 +544,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a314ed29edf2cfb4@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261219T090000
 DTEND;TZID=America/Toronto:20261219T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -673,7 +560,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4aded0e75e723022@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261219T090000
 DTEND;TZID=America/Toronto:20261219T110000
 SUMMARY:Play\, Learn and Connect for Men (birth to 6 years old)
@@ -689,7 +576,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:428fe2c8ffb4f70a@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261219T110000
 DTEND;TZID=America/Toronto:20261219T130000
 SUMMARY:Open Door (birth to 6 years old)
@@ -704,7 +591,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b52ffd41d8ccb419@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261219T123000
 DTEND;TZID=America/Toronto:20261219T140000
 SUMMARY:Open Door (birth to 6 years old)
@@ -720,7 +607,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:497fa53a236bee51@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261221T090000
 DTEND;TZID=America/Toronto:20261221T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -736,7 +623,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8aecf1e398b6ab1d@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261221T091500
 DTEND;TZID=America/Toronto:20261221T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -753,7 +640,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8e023c2418cd5b88@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261221T133000
 DTEND;TZID=America/Toronto:20261221T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -770,7 +657,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6c60001dbb14e135@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261221T140000
 DTEND;TZID=America/Toronto:20261221T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -786,7 +673,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4dbd1e78d6f5daa8@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261222T090000
 DTEND;TZID=America/Toronto:20261222T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -802,7 +689,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fca5697af866faf8@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261222T091500
 DTEND;TZID=America/Toronto:20261222T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -819,7 +706,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7c1abb2b5329c705@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261222T133000
 DTEND;TZID=America/Toronto:20261222T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -836,7 +723,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8300d933dbf30b6c@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261222T140000
 DTEND;TZID=America/Toronto:20261222T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -852,7 +739,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:239aaaa34abfe294@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261223T090000
 DTEND;TZID=America/Toronto:20261223T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -868,7 +755,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:722e434632f4ecf3@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261223T091500
 DTEND;TZID=America/Toronto:20261223T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -885,7 +772,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a10f53455cd87e28@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261223T133000
 DTEND;TZID=America/Toronto:20261223T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -902,7 +789,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4f7d0abb15cd9663@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261223T140000
 DTEND;TZID=America/Toronto:20261223T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -918,7 +805,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:46bc5bf002ae3fcd@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261223T173000
 DTEND;TZID=America/Toronto:20261223T193000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -935,7 +822,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:97ac0f32ce453369@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261224T090000
 DTEND;TZID=America/Toronto:20261224T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -951,7 +838,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:036adcd51c35acbd@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261224T091500
 DTEND;TZID=America/Toronto:20261224T120000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -968,7 +855,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8eb7b22b473576e2@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261224T110000
 DTEND;TZID=America/Toronto:20261224T120000
 SUMMARY:Open Door (birth to 6 years old)
@@ -983,7 +870,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:01804624f9bc5db1@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261229T090000
 DTEND;TZID=America/Toronto:20261229T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -999,7 +886,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9593fc25e253e110@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261229T091500
 DTEND;TZID=America/Toronto:20261229T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1016,7 +903,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cc48a53d610a20f1@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261229T133000
 DTEND;TZID=America/Toronto:20261229T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1033,7 +920,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0e26b6010e1f7c@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261229T140000
 DTEND;TZID=America/Toronto:20261229T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1049,7 +936,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:31b58634aa9a46d0@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261230T090000
 DTEND;TZID=America/Toronto:20261230T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1065,7 +952,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f20f453233a270b6@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261230T091500
 DTEND;TZID=America/Toronto:20261230T111500
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1082,7 +969,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aafa8cede9524f18@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261230T133000
 DTEND;TZID=America/Toronto:20261230T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1099,7 +986,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:278159c8f351ce86@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261230T140000
 DTEND;TZID=America/Toronto:20261230T153000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1115,7 +1002,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0ac2f145f679b426@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261230T173000
 DTEND;TZID=America/Toronto:20261230T193000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1132,7 +1019,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:798aec1224583bc4@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261231T090000
 DTEND;TZID=America/Toronto:20261231T110000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1148,7 +1035,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d026c0b3a3c08ed@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261231T091500
 DTEND;TZID=America/Toronto:20261231T120000
 SUMMARY:Play\, Learn and Connect (birth to 6 years old)
@@ -1165,7 +1052,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fd1e496f17e32289@earlyon-cal
-DTSTAMP:20261217T135707Z
+DTSTAMP:20261218T133627Z
 DTSTART;TZID=America/Toronto:20261231T110000
 DTEND;TZID=America/Toronto:20261231T120000
 SUMMARY:Open Door (birth to 6 years old)
